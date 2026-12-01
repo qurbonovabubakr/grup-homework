@@ -1,0 +1,173 @@
+.con1 {
+    max-width: 1280px;
+    margin: auto;
+    box-sizing: border-box;
+    font-family: "Open Sans", Arial, sans-serif;
+}
+
+.n1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 330px;
+    gap: 50px;
+}
+
+.menu1 {
+    display: flex;
+    gap: 45px;
+}
+
+.menu1 p {
+    font-size: 14px;
+    color: #1f2230;
+}
+
+.login1 {
+    padding: 12px 25px;
+    background-color: #5fa57a;
+    color: white;
+    border-radius: 25px;
+    font-size: 13px;
+}
+
+.m1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 80px;
+
+}
+
+.l1 {
+    position: relative;
+    width: 660px;
+    height: 620px;
+}
+
+.big1 {
+    width: 100%;
+    height: 500px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.card1 {
+    position: absolute;
+    left: -90px;
+    bottom: 0;
+    width: 330px;
+    padding: 25px;
+    box-sizing: border-box;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.ava1 {
+    position: absolute;
+    top: -30px;
+    right: 25px;
+    border-radius: 50%;
+}
+
+.card1 h3 {
+    font-size: 22px;
+    font-weight: 500;
+    color: #1f2230;
+}
+
+.info1 {
+    display: flex;
+    gap: 20px;
+    margin-top: 8px;
+}
+
+.info1 p {
+    font-size: 12px;
+    color: #888;
+}
+
+.rt1 {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.t1 {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #1f2230;
+    line-height: 1.7;
+}
+
+.th1 {
+    position: absolute;
+    left: 270px;
+    bottom: 20px;
+    display: flex;
+    gap: 55px;
+}
+
+.th1 img {
+    border-radius: 15px;
+}
+
+.r1 {
+    width: 441px;
+}
+
+.ad1 {
+    font-size: 13px;
+    color: #888;
+}
+
+.r1 h2 {
+    margin-top: 15px;
+    font-size: 28px;
+    font-weight: 600;
+    color: #1f2230;
+}
+
+.pr1 {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    margin-top: 30px;
+}
+
+.pr1 h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1f2230;
+}
+
+.st1 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.st1 p {
+    font-size: 16px;
+    color: #1f2230;
+}
+
+.ds1 {
+    margin-top: 40px;
+    font-size: 12px;
+    color: #333;
+    
+}
+
+.btn1 {
+    width: 230px;
+    padding: 15px 0;
+    margin: 50px 0 0 auto;
+    text-align: center;
+    background-color: #5fa57a;
+    color: white;
+    border-radius: 30px;
+    font-size: 16px;
+}
+
