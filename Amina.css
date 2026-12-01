@@ -497,6 +497,46 @@
     font-size: 14px;
 }
 
+/* con7 */
+.con7 {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 150px 60px 150px;
+    font-family: "Open Sans", Arial, sans-serif;
+}
+
+.a7 {
+    width: 330px;
+}
+
+.a7 p {
+    font-size: 14px;
+    color: #555;
+   
+}
+
+.s7 {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.c7 h3 {
+    font-size: 24px;
+    font-weight: 400;
+    color: #333;
+}
+
+.c7 p {
+    margin-top: 25px;
+    font-size: 15px;
+    color: #555;
+}
+
+
+
 
 
 
