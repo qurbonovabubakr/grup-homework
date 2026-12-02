@@ -571,3 +571,50 @@
     justify-content: center;
     align-items: center;
 }
+
+.section7 {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 0;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: space-between;
+}
+
+.i {
+    width: 28%;
+    padding-top: 42px;
+}
+
+.i p {
+    font-size: 14px;
+    color: #555555;
+    margin-bottom: 24px;
+}
+
+.i1 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.i1 img {
+    width: 18px;
+    height: 18px;
+}
+
+.i2, .i3, .i4 {
+    width: 18%;
+}
+
+.section7 h3 {
+    font-size: 18px;
+    color: #111111;
+    margin-bottom: 22px;
+}
+
+.i2 p, .i3 p, .i4 p {
+    font-size: 14px;
+    color: #444444;
+    margin-bottom: 14px;
+}
