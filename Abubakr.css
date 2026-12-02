@@ -1,11 +1,42 @@
-*{
+* {
     margin: 0;
     padding: 0;
 }
-.header{
+
+.header {
     margin: auto;
     max-width: 1200px;
+    padding: 30px;
 }
-.q{
-    color: green;
+
+.q1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.q1 h1 {
+    font-size: 24px;
+    color: #222222;
+}
+
+.q2 {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.q-p {
+    color: #333333;
+    font-size: 15px;
+}
+
+.q1-but {
+    background-color: #24a86e;
+    color: #ffffff;
+    border: none;
+    padding: 10px 26px;
+    border-radius: 50px;
+    font-size: 14px;
+    margin-left: 150px;
 }
